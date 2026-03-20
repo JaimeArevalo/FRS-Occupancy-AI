@@ -1,0 +1,5 @@
+frs.db
+uploads/
+.env
+__pycache__/
+.venv/
